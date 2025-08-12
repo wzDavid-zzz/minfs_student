@@ -1,6 +1,6 @@
 package com.ksyun.campus.client.domain;
 
-public class DataServerMsg{
+public class DataServerMsg {
     private String host;
     private int port;
     private int fileTotal;
@@ -49,12 +49,17 @@ public class DataServerMsg{
 
     @Override
     public String toString() {
-        return "DataServerMsg{" +
-                "host='" + host + '\'' +
-                ", port=" + port +
-                ", fileTotal=" + fileTotal +
-                ", capacity=" + capacity +
-                ", useCapacity=" + useCapacity +
+        return "DataServerMsg{\n" +
+                "host='" + host + '\'' + ",\n" +
+                "port=" + port + ",\n" +
+                "fileTotal=" + fileTotal + ",\n" +
+                "capacity=" + capacity + ",\n" +
+                "useCapacity=" + useCapacity + "\n" +
                 '}';
+    }
+
+
+    public String getAddress() {
+        return host+ ":" +port;
     }
 }

@@ -1,6 +1,6 @@
 package com.ksyun.campus.client.domain;
 
-public class MetaServerMsg{
+public class MetaServerMsg {
     private String host;
     private int port;
 
@@ -22,9 +22,10 @@ public class MetaServerMsg{
 
     @Override
     public String toString() {
-        return "MetaServerMsg{" +
-                "host='" + host + '\'' +
-                ", port=" + port +
+        return "MetaServerMsg{\n" +
+                "host='" + host + '\'' + ",\n" +
+                "port=" + port + "\n" +
                 '}';
     }
+
 }

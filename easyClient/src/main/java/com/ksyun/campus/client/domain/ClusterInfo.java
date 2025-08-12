@@ -33,10 +33,9 @@ public class ClusterInfo {
 
     @Override
     public String toString() {
-        return "ClusterInfo{" +
-                "masterMetaServer=" + masterMetaServer +
-                ", slaveMetaServer=" + slaveMetaServer +
-                ", dataServer=" + dataServer +
-                '}';
+        return "ClusterInfo{\n" +
+                "MetaServerMsg=" + masterMetaServer.toString() + ",\n" +
+                "DataServerMsg=" + slaveMetaServer.toString() + "\n" +
+                "}";
     }
 }
